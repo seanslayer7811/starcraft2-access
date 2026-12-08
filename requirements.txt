@@ -1,0 +1,8 @@
+numpy
+comtypes
+pillow
+# Blizzard's bot API (gameplay). Any protobuf works: src\sc2api.py uses its pure-Python mode.
+s2clientprotocol==5.0.17.98310.0
+protobuf
+websocket-client
+mpyq
